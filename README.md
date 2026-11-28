@@ -1,20 +1,18 @@
-# CMPE 255 — Data Mining & Machine Learning — Part 1
+# CMPE 255 — Data Mining & Machine Learning — Part 
 
-End-to-end data science pipelines on two real-world datasets: one **tabular** (NYC Airbnb 2019)
-and one **time series** (PJM East hourly energy load). Each pipeline covers EDA, cleaning,
-outlier/anomaly handling, feature engineering and selection, clustering, manual model comparison,
-and AutoML with **AutoViML**.
 
-> **Status:** **Part 1 complete.** Airbnb notebooks 01–05 and energy notebooks 01–03 have been executed
-> (EDA, cleaning, feature engineering/selection, clustering & anomaly detection, AutoViML & model comparison).
-> Every number below comes **from the executed notebooks**.
 
 ---
 
-YOUTUBE LINKS:
+YOUTUBE LINKS for part 1:
 Part 1 of first one: https://youtu.be/wIj6khOoX94
 Part 2 of first one: https://youtu.be/1-9O898RJwU
 Second dataset:      https://youtu.be/VL89q2k6CtM
+
+[Note: PART 2 contents are in PART 2 FOLDER
+With all necessary deliverables 
+]
+Everything below is for part 1:
 ## 1. Datasets
 
 | | Tabular | Time series |
