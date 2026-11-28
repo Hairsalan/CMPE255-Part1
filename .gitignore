@@ -67,6 +67,15 @@ kaggle.json
 *.key
 .claude/settings.local.json
 
+# ---------- Part 2 (agentic EDA) ----------
+# Raw Telco CSV is downloaded locally (see part2/README.md); keep only the folder.
+# part2/.venv and part2/.env are already covered by the .venv/ and .env rules above.
+part2/data/raw/**
+!part2/data/raw/**/
+!part2/data/raw/.gitkeep
+credentials.yml
+part2/**/sweetviz_report*.html
+
 # ---------- Presentation videos (not submitted; YouTube links are in README.md) ----------
 videos/
 
@@ -79,3 +88,6 @@ Thumbs.db
 desktop.ini
 .vscode/
 .idea/
+
+# Jupyter runtime files
+**/.jupyter_runtime/

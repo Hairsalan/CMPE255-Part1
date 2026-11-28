@@ -1,0 +1,39 @@
+# =============================================================
+# CMPE 255 - Part 2 | Agentic EDA with the EDA Tools Agent
+# Python 3.12 (langchain 1.x requires Python >= 3.11)
+# Install into a separate Part 2 venv:  pip install -r requirements.txt
+# =============================================================
+
+# ---------- The official agent library ----------
+# 0.0.0.9017 is the latest PyPI release. Its EDAToolsAgent and tools/eda.py
+# are identical to the current master branch. Pinned because the library is
+# in beta ("breaking changes may occur until 0.1.0").
+# Note: this also installs streamlit, xgboost and scikit-learn as required
+# dependencies. Part 2 doesn't use them.
+ai-data-science-team==0.0.0.9017
+
+# ---------- Agent / LLM stack (pulled in by the library; bounded here) ----------
+langchain>=1.0,<2
+langchain-openai>=1.0,<2
+langgraph>=1.0,<2
+
+# ---------- EDA tool dependencies ----------
+# These are optional in the library. We install them directly rather than use
+# the "data_science" extra, which would also install sweetviz (not used).
+missingno>=0.5.2          # visualize_missing  (matrix / bar / heatmap)
+pytimetk>=2.5,<3          # generate_correlation_funnel  (binarize + correlate + plot)
+plotnine>=0.12.3          # static correlation-funnel PNG (engine="plotnine")
+matplotlib>=3.8
+plotly>=5.17
+tabulate>=0.9             # needed by pandas .to_markdown() for the agent's artifact previews
+
+# ---------- Data ----------
+# Kept below pandas 3.x as a precaution: pandas 3 changed default dtypes
+# (string dtype, copy-on-write), and neither the agent library nor pytimetk
+# pins against it.
+pandas>=2.2,<3
+
+# ---------- Notebook / config ----------
+python-dotenv>=1.0        # loads OPENAI_API_KEY from part2/.env
+ipykernel>=6.29
+jupyterlab>=4.2

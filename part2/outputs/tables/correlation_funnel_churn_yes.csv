@@ -1,0 +1,56 @@
+feature,bin,correlation
+Churn,No,-1.0
+Churn,Yes,1.0
+Contract,Month-to-month,0.4051029106879892
+OnlineSecurity,No,0.3426367998511221
+TechSupport,No,0.33728072773519696
+tenure,0.0_9.0,0.3147202499624614
+InternetService,Fiber optic,0.30801974494482237
+Contract,Two year,-0.3022534693496502
+PaymentMethod,Electronic check,0.30191874901128457
+OnlineBackup,No,0.26800518096235987
+DeviceProtection,No,0.25248136059568516
+tenure,55.0_72.0,-0.24513553080783643
+StreamingTV,No internet service,-0.22789044975609346
+InternetService,No,-0.22789044975609346
+OnlineBackup,No internet service,-0.22789044975609346
+OnlineSecurity,No internet service,-0.22789044975609346
+TechSupport,No internet service,-0.22789044975609346
+DeviceProtection,No internet service,-0.22789044975609346
+StreamingMovies,No internet service,-0.22789044975609346
+MonthlyCharges,18.2_35.5,-0.20015627835397667
+PaperlessBilling,Yes,0.19182533166646773
+PaperlessBilling,No,-0.19182533166646762
+Contract,One year,-0.17782001834990768
+OnlineSecurity,Yes,-0.17122629194855252
+TechSupport,Yes,-0.1646735559015935
+Dependents,Yes,-0.16422140157972498
+Dependents,No,0.16422140157972498
+SeniorCitizen,1,0.15088932817647324
+SeniorCitizen,0,-0.15088932817647277
+Partner,No,0.15044754495917662
+Partner,Yes,-0.1504475449591766
+MonthlyCharges,70.3_89.8,0.14324312760138694
+PaymentMethod,Credit card (automatic),-0.13430175066262837
+StreamingMovies,No,0.13084502938616743
+StreamingTV,No,0.1289158811151084
+InternetService,DSL,-0.12421382390260381
+PaymentMethod,Bank transfer (automatic),-0.11793667192853863
+tenure,29.0_55.0,-0.09895059463389025
+PaymentMethod,Mailed check,-0.0916828385884292
+MonthlyCharges,89.8_118.8,0.0828331061493022
+OnlineBackup,Yes,-0.08225486893814246
+DeviceProtection,Yes,-0.06615979128028973
+StreamingTV,Yes,0.06322774611875744
+StreamingMovies,Yes,0.061381548015187075
+MultipleLines,Yes,0.04010212769982622
+MultipleLines,No,-0.0325685784501915
+MonthlyCharges,35.5_70.3,-0.02570211292363581
+tenure,9.0_29.0,0.023144777258899584
+PhoneService,No,-0.011941980029002963
+MultipleLines,No phone service,-0.011941980029002963
+PhoneService,Yes,0.011941980029002963
+gender,Female,0.008612095078997867
+gender,Male,-0.008612095078997867
+customerID,-OTHER,
+TotalCharges,-OTHER,
