@@ -1,0 +1,8 @@
+,listings,median_price,median_availability,median_min_nights,median_reviews,median_host_listings,median_km_to_times_sq,entire_home_pct,manhattan_pct
+IQR-flagged,6038.0,100.0,280.0,5.0,3.0,8.0,6.24,49.55,46.9
+Robust-Z-flagged,9451.0,112.0,328.0,3.0,6.0,2.0,6.7,50.19,44.61
+IForest-flagged,392.0,203.0,305.0,2.0,6.0,279.5,6.07,75.26,69.39
+Not flagged by any feature method,28214.0,108.0,3.0,2.0,5.0,1.0,6.22,53.45,45.31
+Excluded (E1/E2),33.0,1700.0,90.0,5.0,0.0,1.0,5.49,12.12,57.58
+Retained (anomaly-excluded variant),39107.0,105.0,45.0,3.0,5.0,1.0,6.37,51.95,44.5
+All training listings,39140.0,105.0,45.0,3.0,5.0,1.0,6.37,51.92,44.51

@@ -1,0 +1,16 @@
+,count
+rows,145366
+columns,2
+first timestamp,2002-01-01 01:00:00
+last timestamp,2018-08-03 00:00:00
+span (days),6057.96
+expected hourly timestamps (complete grid),145392
+unique timestamps in file,145362
+rows sharing a timestamp with another row,8
+fully duplicated rows (same time AND value),0
+grid hours absent from the file,30
+missing PJME_MW values,0
+DST fall-back: repeated hour absent,12
+DST fall-back: repeated hour recorded twice,4
+DST spring-forward: nonexistent hour,17
+not DST-related (missing),1

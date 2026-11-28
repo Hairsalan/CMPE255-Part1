@@ -1,0 +1,20 @@
+,group,newest hour used (h before t),oldest hour used (h before t)
+hour,calendar,0,0
+day_of_month,calendar,0,0
+day_of_week,calendar,0,0
+month,calendar,0,0
+is_weekend,calendar,0,0
+is_major_holiday,calendar,0,0
+hour_sin,cyclical,0,0
+hour_cos,cyclical,0,0
+dow_sin,cyclical,0,0
+dow_cos,cyclical,0,0
+doy_sin,cyclical,0,0
+doy_cos,cyclical,0,0
+lag_24,lag,24,24
+lag_48,lag,48,48
+lag_168,lag,168,168
+lag_336,lag,336,336
+roll_mean_24,rolling,24,47
+roll_mean_168,rolling,24,191
+roll_std_24,rolling,24,47

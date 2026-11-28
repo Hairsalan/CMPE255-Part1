@@ -1,0 +1,23 @@
+,type,mutual_information,perm_importance_mean,decision
+latitude,numeric,0.13649,0.01071,kept: informative by MI and permutation
+longitude,numeric,0.16712,0.07894,kept: informative by MI and permutation
+dist_times_square_km,numeric,0.17205,0.08113,kept: informative by MI and permutation
+log_minimum_nights,numeric,0.04939,0.03572,kept: informative by MI and permutation
+log_number_of_reviews,numeric,0.01971,0.00813,kept: informative by MI and permutation
+log_reviews_per_month,numeric,0.0166,0.00809,kept: informative by MI and permutation
+log_host_listings,numeric,0.17331,0.00673,kept: informative by MI and permutation
+availability_365,numeric,0.04585,0.05277,kept: informative by MI and permutation
+name_length,numeric,0.03328,0.00142,kept: informative by MI
+name_word_count,numeric,0.02491,0.00039,kept: informative by MI
+has_reviews,binary,0.01448,0.00239,kept: informative by MI and permutation
+is_unavailable,binary,0.01767,0.00082,kept: informative by MI
+is_available_all_year,binary,0.00515,0.00143,kept: informative by permutation
+kw_luxury,binary,0.01482,0.00244,kept: informative by MI and permutation
+kw_loft,binary,0.00724,0.00295,kept: informative by permutation
+kw_studio,binary,0.0229,0.0113,kept: informative by MI and permutation
+kw_cozy,binary,0.00848,0.00186,kept: informative by permutation
+kw_private,binary,0.02525,0.00068,kept: informative by MI
+kw_multi_bedroom,binary,0.03923,0.01878,kept: informative by MI and permutation
+room_type,categorical,0.3059,0.61455,kept: informative by MI and permutation
+neighbourhood_group,categorical,0.0853,0.00724,kept: informative by MI and permutation
+neighbourhood,categorical,0.24407,0.00634,kept: informative by MI and permutation

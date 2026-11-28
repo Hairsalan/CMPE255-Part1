@@ -1,0 +1,7 @@
+,type,train_flagged,train_%,excluded_from_training
+IQR (1.5),feature-space,6038,15.43,0
+Robust Z (3.5),feature-space,9451,24.15,0
+Isolation Forest (1%),feature-space,392,1.0,0
+"price >= $1,000",price (diagnostic),241,0.62,33
+price robust z > 3.5 (room type),price (diagnostic),459,1.17,33
+E1/E2 invalid-price rules,price (diagnostic),33,0.08,33

@@ -1,0 +1,5 @@
+,rows,columns,start,end,missing feature values
+energy_train.parquet,127536,28,2002-01-15 01:00:00,2016-08-03 00:00:00,0
+energy_train_anomaly_excluded.parquet,127534,28,2002-01-15 01:00:00,2016-08-03 00:00:00,0
+energy_validation.parquet,8760,28,2016-08-03 01:00:00,2017-08-03 00:00:00,0
+energy_test.parquet,8760,28,2017-08-03 01:00:00,2018-08-03 00:00:00,0

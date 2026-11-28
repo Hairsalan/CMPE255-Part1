@@ -1,0 +1,22 @@
+,dtype,role,description,missing
+id,int64,identifier,Unique listing id. Not a feature,0
+host_id,int64,grouping key,Host identifier for the host-grouped split. Never a feature,0
+name,object,text,Listing title ('' if missing in raw data),0
+neighbourhood_group,object,categorical,Borough,0
+neighbourhood,object,categorical,Neighbourhood (221 levels; encode on training data only),0
+latitude,float64,numeric,Latitude (validated inside NYC),0
+longitude,float64,numeric,Longitude (validated inside NYC),0
+room_type,object,categorical,"Entire home/apt, Private room, Shared room",0
+price,int64,TARGET,"Nightly price in USD, original values (> 0)",0
+minimum_nights,int64,numeric,"Original minimum nights (preserved, max 1,250)",0
+minimum_nights_capped,int64,numeric,minimum_nights capped at 365,0
+number_of_reviews,int64,numeric,Total reviews,0
+last_review,datetime64[ns],date,Date of last review; NaT if never reviewed (not imputed),10051
+has_reviews,bool,indicator,True if number_of_reviews > 0,0
+reviews_per_month,float64,numeric,Reviews per month; 0 for never-reviewed listings,0
+calculated_host_listings_count,int64,numeric,Host's listings in the original snapshot,0
+availability_365,int64,numeric,Available days in the next 365 (0 is valid),0
+flag_extreme_price,bool,filter flag (target-derived),"price >= $1,000. Not a feature",0
+flag_price_iqr_high,bool,filter flag (target-derived),price above log-IQR fence ($706.84). Not a feature,0
+flag_iforest_outlier,bool,diagnostic flag (target-derived),Isolation Forest top 1%. Not a feature,0
+flag_min_nights_over_365,bool,indicator,minimum_nights was > 365 (capped),0

@@ -1,0 +1,4 @@
+,"flag_extreme_price (>= $1,000)",flag_price_iqr_high (log IQR),flag_iforest_outlier
+"flag_extreme_price (>= $1,000)",298,298,33
+flag_price_iqr_high (log IQR),298,589,40
+flag_iforest_outlier,33,40,489

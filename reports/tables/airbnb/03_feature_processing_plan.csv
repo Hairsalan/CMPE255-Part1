@@ -1,0 +1,33 @@
+feature,type,processing
+latitude,numeric,median impute + StandardScaler
+longitude,numeric,median impute + StandardScaler
+dist_times_square_km,numeric,median impute + StandardScaler
+log_minimum_nights,numeric,median impute + StandardScaler
+log_number_of_reviews,numeric,median impute + StandardScaler
+log_reviews_per_month,numeric,median impute + StandardScaler
+log_host_listings,numeric,median impute + StandardScaler
+availability_365,numeric,median impute + StandardScaler
+name_length,numeric,median impute + StandardScaler
+name_word_count,numeric,median impute + StandardScaler
+last_review_year,numeric,median impute + StandardScaler
+has_reviews,binary,passthrough (0/1)
+reviewed_in_2019,binary,passthrough (0/1)
+is_unavailable,binary,passthrough (0/1)
+is_available_all_year,binary,passthrough (0/1)
+is_multi_listing_host,binary,passthrough (0/1)
+flag_min_nights_over_365,binary,passthrough (0/1)
+kw_luxury,binary,passthrough (0/1)
+kw_penthouse,binary,passthrough (0/1)
+kw_loft,binary,passthrough (0/1)
+kw_studio,binary,passthrough (0/1)
+kw_cozy,binary,passthrough (0/1)
+kw_spacious,binary,passthrough (0/1)
+kw_large,binary,passthrough (0/1)
+kw_sunny,binary,passthrough (0/1)
+kw_view,binary,passthrough (0/1)
+kw_private,binary,passthrough (0/1)
+kw_shared,binary,passthrough (0/1)
+kw_multi_bedroom,binary,passthrough (0/1)
+room_type,categorical (low),OneHotEncoder(handle_unknown='ignore')
+neighbourhood_group,categorical (low),OneHotEncoder(handle_unknown='ignore')
+neighbourhood,categorical (high),"OneHotEncoder(min_frequency=30, handle_unknown='infrequent_if_exist')"

@@ -1,0 +1,2 @@
+,count,mean,std,min,50%,90%,99%,max,> 2 km,> 3 km,> 5 km
+km_to_neighbourhood_median,48895.0,0.725,0.487,0.0,0.621,1.388,2.262,4.024,910,56,0

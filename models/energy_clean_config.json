@@ -1,0 +1,40 @@
+{
+  "source_file": "data/raw/energy/PJME_hourly.csv",
+  "source_md5": "5908f274ab73d5eaeb88654a8d238df3",
+  "clean_file": "data/processed/energy_clean.parquet",
+  "clean_md5": "b5e403c282079e81e7f684ef766e42f8",
+  "rows": 145392,
+  "timestamp_convention": "hour-ending, local US Eastern clock time (naive)",
+  "forecast_horizon_hours": 24,
+  "min_lag_hours": 24,
+  "split": {
+    "train": {
+      "start": "2002-01-01 01:00:00",
+      "end": "2016-08-03 00:00:00",
+      "hours": 127872
+    },
+    "validation": {
+      "start": "2016-08-03 01:00:00",
+      "end": "2017-08-03 00:00:00",
+      "hours": 8760
+    },
+    "test": {
+      "start": "2017-08-03 01:00:00",
+      "end": "2018-08-03 00:00:00",
+      "hours": 8760
+    }
+  },
+  "anomaly_thresholds": {
+    "spike_candidate_abs_z": 8,
+    "spike_confirmed_abs_z": 10,
+    "spike_residual_median_train": -14.5,
+    "spike_residual_robust_scale_train": 352.859,
+    "context_groups": [
+      "month",
+      "hour",
+      "weekend"
+    ],
+    "context_iqr_factor": 3
+  },
+  "imputation": "linear time interpolation of 1-hour gaps (limit 3); DST duplicates averaged"
+}

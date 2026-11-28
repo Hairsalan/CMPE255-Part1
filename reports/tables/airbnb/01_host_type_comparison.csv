@@ -1,0 +1,4 @@
+host_type,listings,median_price,median_availability,median_reviews,entire_home_pct
+1 listing,32303,119.0,6.0,4.0,58.8
+2–9 listings,13415,85.0,137.0,11.0,32.5
+10+ listings,3177,169.0,318.0,1.0,64.8

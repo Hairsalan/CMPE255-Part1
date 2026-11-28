@@ -1,0 +1,8 @@
+,AutoViML run
+status,trained and predicted
+final model class,CatBoostRegressor
+training rows / input features,"127,536 / 14"
+features kept by AutoViML,"11: lag_24, hour, roll_mean_24, dow_sin, day_of_week, hour_cos, hour_sin, doy_cos, doy_sin, roll_std_24, dow_cos"
+AutoViML's own (shuffled) hold-out RMSE,1531.1984
+prediction columns returned,"PJME_MW_LassoLarsCV_predictions, PJME_MW_Decision_Tree_predictions, PJME_MW_KNN_Regressor_predictions, PJME_MW_RF_Regressor_predictions, PJME_MW_CatBoost_predictions, PJME_MW_Ensembled_predictions, PJME_MW_predictions"
+runtime (min),2.15

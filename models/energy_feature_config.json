@@ -1,0 +1,91 @@
+{
+  "target": "PJME_MW",
+  "forecast_horizon_hours": 24,
+  "min_lag_hours": 24,
+  "features_all": [
+    "hour",
+    "day_of_month",
+    "day_of_week",
+    "month",
+    "is_weekend",
+    "is_major_holiday",
+    "hour_sin",
+    "hour_cos",
+    "dow_sin",
+    "dow_cos",
+    "doy_sin",
+    "doy_cos",
+    "lag_24",
+    "lag_48",
+    "lag_168",
+    "lag_336",
+    "roll_mean_24",
+    "roll_mean_168",
+    "roll_std_24"
+  ],
+  "features_selected": [
+    "lag_24",
+    "lag_168",
+    "hour",
+    "day_of_week",
+    "roll_mean_24",
+    "hour_cos",
+    "dow_cos",
+    "dow_sin",
+    "doy_cos",
+    "lag_336",
+    "lag_48",
+    "roll_std_24",
+    "doy_sin",
+    "hour_sin"
+  ],
+  "history_features_oldest_hour": {
+    "lag_24": 24,
+    "lag_48": 48,
+    "lag_168": 168,
+    "lag_336": 336,
+    "roll_mean_24": 47,
+    "roll_mean_168": 191,
+    "roll_std_24": 47
+  },
+  "major_holidays (training-only rule \u2264 \u22125%)": [
+    "Christmas Day",
+    "Labor Day",
+    "Thanksgiving Day",
+    "New Year's Day",
+    "Independence Day"
+  ],
+  "never_use_as_features": [
+    "meta_is_imputed",
+    "meta_flag_spike_confirmed",
+    "meta_flag_extreme_high",
+    "meta_flag_extreme_low",
+    "meta_day_cluster",
+    "meta_iforest_day_flag",
+    "split"
+  ],
+  "kmeans": {
+    "K": 4,
+    "input": "24 hourly values / daily mean (shape)",
+    "fitted_on": "training days",
+    "cluster_names": {
+      "0": "Winter \u2013 all days",
+      "1": "Summer \u2013 all days",
+      "2": "Weekday \u2013 spring/autumn",
+      "3": "Weekend / holiday"
+    }
+  },
+  "iforest": {
+    "input": "24 hourly values, StandardScaler fitted on training days",
+    "contamination": 0.01
+  },
+  "train_variants": {
+    "all": 127536,
+    "anomaly_excluded": 127534
+  },
+  "excluded_rows": [
+    "2002-03-28 18:00:00",
+    "2002-11-19 05:00:00"
+  ],
+  "source_clean_md5": "b5e403c282079e81e7f684ef766e42f8"
+}

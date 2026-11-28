@@ -1,0 +1,5 @@
+room_type,room-type median price ($),room-type MAD (log),"price >= $1,000",robust z > 3.5 within room type,"price = $9,999 / $10,000"
+Entire home/apt,160.0,0.328,200.0,253.0,4.0
+Private room,70.0,0.322,37.0,190.0,1.0
+Shared room,45.0,0.395,4.0,16.0,0.0
+All,,,241.0,459.0,5.0

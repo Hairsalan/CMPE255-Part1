@@ -1,0 +1,40 @@
+# CMPE 255 - Part 1
+# Python 3.12 (tested with 3.12.10 on Windows 10)
+#
+# Install:   python -m pip install -r requirements.txt
+# Exact full environment (every transitive package): requirements-lock.txt
+#
+# NOTE: pandas is pinned to 2.2.x on purpose. AutoViML 0.2.2 declares
+# "pandas>=2.0" but crashes under pandas 3.x (pandas 3 uses a new default
+# `str` dtype that AutoViML treats as numeric). Verified in this environment.
+
+# --- Core data stack ---
+numpy==1.26.4          # AutoViML requires numpy<2
+pandas==2.2.3
+scipy==1.11.4          # AutoViML pins this exact version
+pyarrow==17.0.0        # Parquet files for notebook-to-notebook handoff
+
+# --- Visualization ---
+matplotlib==3.11.2
+seaborn==0.13.2
+
+# --- Statistics / time series ---
+statsmodels==0.15.0    # seasonal decomposition (STL), ACF/PACF plots
+
+# --- Machine learning ---
+scikit-learn==1.5.2    # AutoViML requires scikit-learn<=1.5.2
+xgboost==1.7.6         # AutoViML requires xgboost<=1.7.6
+lightgbm==4.7.0
+catboost==1.2.10
+imbalanced-learn==0.14.2
+shap==0.49.1
+
+# --- AutoML ---
+autoviml==0.2.2
+
+# --- Notebooks ---
+jupyterlab==4.6.6
+notebook==7.6.5
+ipykernel==7.4.0
+ipywidgets==8.1.9
+nbformat==5.11.1

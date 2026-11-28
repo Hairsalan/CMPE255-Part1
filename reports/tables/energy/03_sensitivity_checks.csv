@@ -1,0 +1,4 @@
+,validation RMSE (MW),difference vs. chosen (MW)
+"Random Forest: 14 selected features, variant A (chosen setup)",2404.66,0.0
+"Random Forest: all 19 features, variant A",2399.07,-5.59
+"Random Forest: 14 selected features, variant B (2 rows excluded)",2409.72,5.06

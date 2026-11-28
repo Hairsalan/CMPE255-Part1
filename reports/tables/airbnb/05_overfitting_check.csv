@@ -1,0 +1,8 @@
+experiment,model,feature_set,train_fold_rmse_log,cv_rmse_log (train-internal),cv_rmse_log_std,test_rmse_log,gap_cv_minus_train,gap_test_minus_cv
+XGBoost | train=all | features=base,XGBoost,base,0.3554,0.4242,0.0071,0.426,0.0688,0.0018
+Random Forest | train=all | features=base,Random Forest,base,0.3157,0.43,0.0089,0.4299,0.1143,-0.0001
+Extra Trees | train=all | features=base,Extra Trees,base,0.3251,0.4339,0.0087,0.4341,0.1089,0.0002
+Ridge | train=all | features=base,Ridge,base,0.4388,0.4423,0.0076,0.4456,0.0035,0.0033
+Group-median baseline | train=all | features=base,Group-median baseline,base,0.511,0.5116,0.0108,0.5198,0.0006,0.0082
+Mean baseline | train=all | features=base,Mean baseline,base,0.6896,0.6896,0.0068,0.7003,0.0,0.0107
+Median baseline | train=all | features=base,Median baseline,base,0.6928,0.6929,0.0063,0.7057,0.0001,0.0128

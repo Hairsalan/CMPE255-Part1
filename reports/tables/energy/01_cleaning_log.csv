@@ -1,0 +1,8 @@
+step,rows after step,details
+0. raw file loaded,145366,as read from CSV
+1. parse Datetime (explicit format) and sort,145366,"0 parse failures; 6,041 out-of-order positions fixed by sorting"
+2. average duplicated DST fall-back timestamps,145362,4 timestamps × 2 readings -> 1 averaged value each
+3. reindex to complete hourly grid,145392,30 missing hours inserted as NaN
+4. linear time interpolation of missing hours,145392,30 hours filled (all gaps = 1 h); flagged is_imputed
+5. anomaly flags (methods A and B),145392,"5 spike candidates, 390 extreme-high, 56 extreme-low hours flagged; none removed"
+6. replace confirmed spikes (training only),145392,2 hours replaced by neighbour average

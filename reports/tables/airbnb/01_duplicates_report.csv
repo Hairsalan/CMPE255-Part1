@@ -1,0 +1,6 @@
+,rows_involved,extra_copies
+Exact duplicate rows (all columns),0,0
+Duplicate id,0,0
+Duplicate ignoring id,0,0
+Same host + coordinates + room_type + price + min_nights,2,1
+Same host + name + neighbourhood + room_type + price,207,125

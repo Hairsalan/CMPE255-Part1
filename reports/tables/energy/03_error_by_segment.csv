@@ -1,0 +1,9 @@
+,hours,MAE Random Forest (MW),MAE persistence (MW),MAPE Random Forest (%)
+day cluster: Winter – all days,3479.0,1663.07,2007.63,5.26
+day cluster: Summer – all days,2280.0,2193.62,2701.37,6.21
+day cluster: Weekday – spring/autumn,1776.0,1764.96,2157.14,5.73
+day cluster: Weekend / holiday,1224.0,2142.08,2640.15,7.58
+seasonal extreme hour (nb 01 flag),26.0,3459.98,1881.19,11.1
+Isolation Forest flagged day (nb 02),48.0,5086.65,2137.46,11.63
+all other hours,8685.0,1866.4,2309.13,5.88
+ALL test hours,8759.0,1888.77,2306.92,5.93

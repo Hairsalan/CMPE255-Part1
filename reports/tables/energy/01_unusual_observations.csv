@@ -1,0 +1,19 @@
+kind,Datetime,PJME_MW,change_from_prev_hour
+lowest value,2012-10-30 04:00:00,14544.0,
+lowest value,2012-10-30 03:00:00,14586.0,
+lowest value,2012-10-30 05:00:00,14821.0,
+lowest value,2012-10-30 02:00:00,14955.0,
+lowest value,2012-10-30 01:00:00,15390.0,
+highest value,2006-08-02 17:00:00,62009.0,
+highest value,2006-08-02 16:00:00,61909.0,
+highest value,2006-08-03 17:00:00,61796.0,
+highest value,2006-08-03 16:00:00,61770.0,
+highest value,2011-07-22 15:00:00,61646.0,
+largest 1-hour change,2012-06-30 00:00:00,39097.0,-6866.0
+largest 1-hour change,2002-11-19 05:00:00,32332.0,6326.0
+largest 1-hour change,2002-03-28 18:00:00,34714.0,5629.0
+largest 1-hour change,2003-07-20 11:00:00,35117.0,5115.0
+largest 1-hour change,2008-06-10 00:00:00,43857.0,-4925.0
+largest 1-hour change,2011-06-02 00:00:00,38572.0,-4888.0
+largest 1-hour change,2007-06-27 23:00:00,44168.0,-4810.0
+largest 1-hour change,2005-06-09 00:00:00,37804.0,-4681.0

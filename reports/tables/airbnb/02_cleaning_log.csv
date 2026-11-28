@@ -1,0 +1,5 @@
+step,rows_before,rows_after,rows_removed,note
+Load raw CSV,48895,48895,0,No changes
+Remove duplicate rows / ids,48895,48895,0,None found; nothing removed
+Remove price == 0,48895,48884,11,Invalid target value; rows saved to 02_removed_rows.csv
+Outlier treatment,48884,48884,0,Flags + minimum_nights_capped added; no rows removed

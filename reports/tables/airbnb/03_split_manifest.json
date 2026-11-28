@@ -1,0 +1,12 @@
+{
+  "method": "GroupShuffleSplit(n_splits=1, test_size=0.2, random_state=42), groups=host_id",
+  "source_file": "data/processed/airbnb_clean.parquet",
+  "source_md5": "2d963cbe1f1f0913eb32014d5eeaa14c",
+  "n_train": 39140,
+  "n_test": 9744,
+  "n_train_hosts": 29964,
+  "n_test_hosts": 7491,
+  "host_overlap": 0,
+  "train_ids_sha256": "cc5b572eca6e751eb84abbb0a06981f9910efd27bb502b01cc53d0fe37543036",
+  "test_ids_sha256": "80fd2b42452150b003c9b841f33d2818e03f19bb101a6fc249db8f25a1fc4598"
+}

@@ -1,0 +1,4 @@
+,rows,rows_removed_vs_original,median_price,max_price,flag_extreme_price_rows
+train: all observations,39140,0,105.0,10000.0,241.0
+train: anomaly-excluded,39107,33,105.0,8500.0,208.0
+"test (unchanged, prices not inspected)",9744,0,,,

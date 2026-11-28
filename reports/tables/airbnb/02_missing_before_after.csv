@@ -1,0 +1,5 @@
+,missing_before,missing_after,treatment
+last_review,10052,10052,Parsed to datetime; missing kept as NaT (not imputed); has_reviews added
+reviews_per_month,10052,0,Filled with 0 (0 reviews -> 0 per month)
+host_name,21,21,Not imputed; column dropped in §6
+name,16,0,Filled with empty string

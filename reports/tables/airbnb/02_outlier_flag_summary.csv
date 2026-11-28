@@ -1,0 +1,5 @@
+,listings_flagged,share_%,derived_from_price,rows_removed
+flag_extreme_price,298,0.61,True,0
+flag_price_iqr_high,589,1.2,True,0
+flag_iforest_outlier,489,1.0,True,0
+flag_min_nights_over_365,14,0.03,False,0

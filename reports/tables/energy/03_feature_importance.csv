@@ -1,0 +1,15 @@
+,RMSE increase (MW),std,in AutoViML's kept features
+lag_24,4732.76,23.13,True
+lag_168,146.04,5.93,False
+roll_mean_24,87.15,3.84,True
+doy_cos,86.78,5.75,True
+hour,84.07,4.53,True
+dow_sin,83.75,5.83,True
+day_of_week,76.48,4.92,True
+lag_48,53.12,2.22,False
+hour_cos,52.87,4.49,True
+roll_std_24,49.67,2.82,True
+lag_336,46.57,4.27,False
+doy_sin,21.95,6.1,True
+dow_cos,17.0,2.68,True
+hour_sin,2.8,1.67,True

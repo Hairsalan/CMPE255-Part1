@@ -1,0 +1,8 @@
+check,passed
+"validation rows = 8,760 (nothing removed)",True
+"test rows = 8,760 (nothing removed)",True
+"train ends before validation starts, validation before test",True
+variant B = variant A minus the confirmed-error rows only,True
+no missing feature values in any file,True
+K-Means / Isolation Forest fitted on training days only,True
+energy_clean.parquet unchanged (MD5),True

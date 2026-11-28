@@ -1,0 +1,17 @@
+,dtype,non_null,null,n_unique,example_value
+id,int64,48895,0,48895,2539
+name,object,48879,16,47905,Clean & quiet apt home by the park
+host_id,int64,48895,0,37457,2787
+host_name,object,48874,21,11452,John
+neighbourhood_group,object,48895,0,5,Brooklyn
+neighbourhood,object,48895,0,221,Kensington
+latitude,float64,48895,0,19048,40.64749
+longitude,float64,48895,0,14718,-73.97237
+room_type,object,48895,0,3,Private room
+price,int64,48895,0,674,149
+minimum_nights,int64,48895,0,109,1
+number_of_reviews,int64,48895,0,394,9
+last_review,object,38843,10052,1764,2018-10-19
+reviews_per_month,float64,38843,10052,937,0.21
+calculated_host_listings_count,int64,48895,0,47,6
+availability_365,int64,48895,0,366,365

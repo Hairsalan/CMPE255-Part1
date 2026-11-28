@@ -1,0 +1,11 @@
+id,name,neighbourhood_group,room_type,price,minimum_nights,number_of_reviews,calculated_host_listings_count,availability_365,iforest_score
+12368099,Home 4 Medical Professionals-St Johns Hospital,Queens,Private room,40,30,0,43,354,0.6646
+5581442,Home 4 Medical Professionals- St Johns Episcopal 4,Queens,Private room,38,30,5,43,312,0.6612
+5581272,"Home 4 Medical Professionals - The ""Horripilation""",Queens,Private room,38,30,4,43,222,0.6577
+15054327,"Home 4 Medical Professionals - The ""Crepitus""",Queens,Private room,40,30,0,43,313,0.6546
+15053461,"Home 4 Medical Professionals- The ""Fasciculation""",Queens,Private room,40,30,1,43,354,0.6539
+5188840,Home 4 Medical Professionals-St John's Episcopal 2,Queens,Private room,38,6,5,43,313,0.652
+35199464,"Penthouse on the beach 3 floors of art, fun,surf,",Queens,Entire home/apt,900,2,0,5,365,0.6495
+5384774,"Home For Medical Professionals - ""The Singultus""",Queens,Private room,42,6,2,43,151,0.6474
+13963005,Gorgeous 2 Bedroom apartment,Queens,Entire home/apt,2350,365,0,1,364,0.6464
+15054617,"Home 4 Medical Professionals - The ""Syncope""",Queens,Private room,43,30,2,43,306,0.6449

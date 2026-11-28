@@ -1,0 +1,4 @@
+cluster,name,train_listings,train_%,test_listings,test_%
+1,Active short-stay,14350,36.66,3626,37.21
+2,Dormant / occasional,21205,54.18,5303,54.42
+0,Long-stay commercial,3585,9.16,815,8.36

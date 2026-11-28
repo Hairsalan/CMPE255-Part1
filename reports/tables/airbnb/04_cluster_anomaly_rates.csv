@@ -1,0 +1,4 @@
+cluster_name,listings,iqr_flag_pct,robust_z_flag_pct,iforest_flag_pct,extreme_price_pct,excluded_rows
+Active short-stay,14350,14.04,32.43,0.66,0.29,0
+Dormant / occasional,21205,4.75,7.42,0.01,0.75,27
+Long-stay commercial,3585,84.1,89.9,8.2,1.09,6

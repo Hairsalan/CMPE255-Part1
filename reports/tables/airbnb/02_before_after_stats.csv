@@ -1,0 +1,8 @@
+,count_before,count_after,mean_before,mean_after,median_before,median_after,min_before,min_after,max_before,max_after
+price,48895.0,48884.0,152.721,152.755,106.0,106.0,0.0,10.0,10000.0,10000.0
+minimum_nights,48895.0,48884.0,7.03,7.03,3.0,3.0,1.0,1.0,1250.0,1250.0
+number_of_reviews,48895.0,48884.0,23.274,23.272,5.0,5.0,0.0,0.0,629.0,629.0
+reviews_per_month,38843.0,48884.0,1.373,1.091,0.72,0.37,0.01,0.0,58.5,58.5
+calculated_host_listings_count,48895.0,48884.0,7.144,7.145,1.0,1.0,1.0,1.0,327.0,327.0
+availability_365,48895.0,48884.0,112.781,112.779,45.0,45.0,0.0,0.0,365.0,365.0
+minimum_nights_capped,,48884.0,,6.943,,3.0,,1.0,,365.0

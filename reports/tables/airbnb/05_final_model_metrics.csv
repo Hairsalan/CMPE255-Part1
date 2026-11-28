@@ -1,0 +1,2 @@
+experiment,MAE_log,RMSE_log,R2_log,MAE_usd,RMSE_usd,R2_usd,MedAE_usd
+XGBoost | train=all | features=base,0.2987,0.426,0.6297,55.5972,201.8494,0.1725,22.5491

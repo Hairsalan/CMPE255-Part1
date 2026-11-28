@@ -1,0 +1,21 @@
+experiment,rank,model,family,train_variant,feature_set,train_rows,cv_rmse_log (train-internal),MAE_log,RMSE_log,R2_log,MAE_usd,RMSE_usd,R2_usd,MedAE_usd
+XGBoost | train=all | features=base,1,XGBoost,traditional,all,base,39140,0.4242,0.2987,0.426,0.6297,55.5972,201.8494,0.1725,22.5491
+XGBoost | train=all | features=base+cluster,2,XGBoost,traditional,all,base+cluster,39140,,0.2984,0.4266,0.6288,55.6447,202.2113,0.1695,22.406
+XGBoost | train=excluded | features=base,3,XGBoost,traditional,excluded,base,39107,,0.2977,0.4266,0.6287,55.559,202.2721,0.169,22.4638
+Random Forest | train=all | features=base,4,Random Forest,traditional,all,base,39140,0.43,0.3018,0.4299,0.6229,55.964,202.9879,0.1631,22.916
+Random Forest | train=all | features=base+cluster,5,Random Forest,traditional,all,base+cluster,39140,,0.3021,0.4304,0.6221,56.045,203.271,0.1608,23.1019
+Random Forest | train=excluded | features=base,6,Random Forest,traditional,excluded,base,39107,,0.3012,0.4305,0.622,55.9388,203.3403,0.1602,22.7866
+AutoViML AV_catboost | train=all | features=base,7,AutoViML AV_catboost,AutoViML,all,base,39140,,0.3044,0.4331,0.6174,56.4602,201.74,0.1733,23.1057
+AutoViML AV_catboost ensemble | train=all | features=base,8,AutoViML AV_catboost ensemble,AutoViML,all,base,39140,,0.3035,0.4332,0.6171,56.1688,203.8442,0.156,22.9904
+Extra Trees | train=excluded | features=base,9,Extra Trees,traditional,excluded,base,39107,,0.304,0.4341,0.6156,56.4948,203.4306,0.1594,23.0455
+Extra Trees | train=all | features=base,10,Extra Trees,traditional,all,base,39140,0.4339,0.3047,0.4341,0.6156,56.4792,203.1396,0.1618,23.2844
+Extra Trees | train=all | features=base+cluster,11,Extra Trees,traditional,all,base+cluster,39140,,0.305,0.4351,0.6138,56.5273,203.3829,0.1598,23.2688
+Ridge | train=all | features=base+cluster,12,Ridge,traditional,all,base+cluster,39140,,0.3143,0.4453,0.5954,57.5667,204.5712,0.15,24.3272
+Ridge | train=all | features=base,13,Ridge,traditional,all,base,39140,0.4423,0.3149,0.4456,0.5949,57.6627,204.4913,0.1506,24.42
+Ridge | train=excluded | features=base,14,Ridge,traditional,excluded,base,39107,,0.3146,0.4458,0.5945,57.6396,204.6371,0.1494,24.1974
+Group-median baseline | train=excluded | features=base,15,Group-median baseline,baseline,excluded,base,39107,,0.3727,0.5198,0.4488,66.0632,214.4632,0.0658,30.0
+Group-median baseline | train=all | features=base,16,Group-median baseline,baseline,all,base,39140,0.5116,0.3727,0.5198,0.4488,66.0632,214.4632,0.0658,30.0
+Mean baseline | train=all | features=base,17,Mean baseline,baseline,all,base,39140,0.6896,0.5552,0.7003,-0.0006,86.0494,225.8897,-0.0364,50.7988
+Mean baseline | train=excluded | features=base,18,Mean baseline,baseline,excluded,base,39107,,0.5552,0.7004,-0.0008,86.0397,225.943,-0.0369,50.5155
+Median baseline | train=excluded | features=base,19,Median baseline,baseline,excluded,base,39107,,0.5549,0.7057,-0.016,86.0061,227.4805,-0.0511,45.0
+Median baseline | train=all | features=base,20,Median baseline,baseline,all,base,39140,0.6929,0.5549,0.7057,-0.016,86.0061,227.4805,-0.0511,45.0

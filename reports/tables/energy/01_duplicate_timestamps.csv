@@ -1,0 +1,5 @@
+Datetime,reading_1,reading_2,abs_difference,difference_%,value_at_01:00,value_at_03:00,average_used,category
+2014-11-02 02:00:00,22935.0,23755.0,820.0,3.51,23538.0,22789.0,23345.0,DST fall-back: repeated hour recorded twice
+2015-11-01 02:00:00,21567.0,21171.0,396.0,1.85,22614.0,20861.0,21369.0,DST fall-back: repeated hour recorded twice
+2016-11-06 02:00:00,20795.0,21692.0,897.0,4.22,22259.0,20609.0,21243.5,DST fall-back: repeated hour recorded twice
+2017-11-05 02:00:00,21236.0,20666.0,570.0,2.72,22166.0,20409.0,20951.0,DST fall-back: repeated hour recorded twice

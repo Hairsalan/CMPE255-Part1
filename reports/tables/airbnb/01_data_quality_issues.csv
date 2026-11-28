@@ -1,0 +1,16 @@
+issue,column,rows_affected,proposed_action,share_%
+reviews_per_month missing (structural: 0 reviews),reviews_per_month,10052,Fill with 0 (no reviews -> 0 per month),20.56
+last_review missing (structural: 0 reviews),last_review,10052,Do not impute a date; derive days_since_last_review + has_reviews flag,20.56
+last_review stored as text,last_review,38843,Parse to datetime,79.44
+name missing,name,16,Fill with empty string (only used for text flags),0.03
+host_name missing,host_name,21,Ignore; column dropped from modeling,0.04
+Exact / id duplicates,all,0,None found; no action,0.0
+Near-duplicate listings (same host+title+nbhd+room+price),multiple,125,Keep (distinct units); use host-grouped split as robustness check,0.26
+price == 0 (invalid target),price,11,Remove rows,0.02
+"price >= $1,000 (suspicious upper tail)",price,298,Compare: drop above train-set high percentile vs. keep with log target,0.61
+price highly skewed (skew > 10),price,48895,Model log1p(price),100.0
+minimum_nights > 365 (implausible),minimum_nights,14,Cap at 365 (or flag),0.03
+reviews_per_month above 99.9th percentile,reviews_per_month,39,Flag; consider capping for linear models,0.08
+availability_365 == 0 (inactive or fully booked),availability_365,17533,Keep value; add is_unavailable indicator,35.86
+High-cardinality neighbourhood (rare levels < 10 listings),neighbourhood,53,Group rare levels / smoothed target encoding (train only),
+Identifier columns,"id, host_id, host_name",48895,Exclude from model features,100.0

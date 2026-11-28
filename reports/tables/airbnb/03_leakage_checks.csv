@@ -1,0 +1,12 @@
+check,passed,detail
+No host appears in both train and test,True,0 shared hosts
+No identifiers / raw text / raw date among features,True,found: none
+No price or price-derived flags among features,True,found: none
+Processed matrix has no price-related column names,True,133 processed columns checked
+Scaler means equal TRAINING means,True,StandardScaler.mean_ matches the training columns
+Scaler means differ from full-data means (proves test rows were not used),True,would be equal if the scaler had seen the test set
+Imputer medians equal TRAINING medians,True,SimpleImputer.statistics_
+Neighbourhood encoder knows only TRAINING categories,True,220 categories; unseen test values excluded: ['Willowbrook']
+Feature-selection rows are a subset of the training set,True,"39,140 rows used, 0 from test"
+Selection fit/validation parts are inside the training set,True,internal host-grouped split
+Engineered features identical whether computed per split or on all rows,True,features depend only on each row's own values

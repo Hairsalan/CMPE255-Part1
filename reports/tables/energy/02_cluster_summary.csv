@@ -1,0 +1,5 @@
+cluster,train_days,weekend_share,dominant season,dominant season share,peak hour (HE),peak / daily mean,trough / daily mean,mean daily load (MW),major-holiday share,name,days in validation,days in test
+0,1506,0.24,winter,0.564,20,1.103,0.853,32624.207,0.013,Winter – all days,132,145
+1,1372,0.27,summer,0.772,17,1.218,0.729,36421.867,0.017,Summer – all days,103,95
+2,1583,0.001,spring/autumn,0.747,18,1.12,0.768,30346.073,0.0,Weekday – spring/autumn,81,74
+3,867,0.909,spring/autumn,0.584,21,1.135,0.832,28205.437,0.035,Weekend / holiday,49,51

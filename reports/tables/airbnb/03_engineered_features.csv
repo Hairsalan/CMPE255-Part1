@@ -1,0 +1,25 @@
+,definition,dtype,train_mean_or_share,train_missing
+log_number_of_reviews,log(1 + number_of_reviews),float64,1.9875,0
+log_reviews_per_month,log(1 + reviews_per_month),float64,0.5413,0
+log_host_listings,log(1 + calculated_host_listings_count),float64,1.0939,0
+is_multi_listing_host,calculated_host_listings_count > 1,bool,0.3399,0
+log_minimum_nights,log(1 + minimum_nights_capped)  [cap 365 from NB02; original kept],float64,1.502,0
+name_length,number of characters in the title,int64,36.8697,0
+name_word_count,number of whitespace-separated words in the title,int32,6.1061,0
+kw_luxury,title matches regex  \bluxur,bool,0.0394,0
+kw_penthouse,title matches regex  \bpenthouse,bool,0.0082,0
+kw_loft,title matches regex  \bloft,bool,0.0448,0
+kw_studio,title matches regex  \bstudio,bool,0.0841,0
+kw_cozy,title matches regex  \bcozy|\bcosy,bool,0.1087,0
+kw_spacious,title matches regex  \bspacious,bool,0.0788,0
+kw_large,title matches regex  \blarge\b|\bhuge\b,bool,0.0635,0
+kw_sunny,title matches regex  \bsunny\b|\bbright\b,bool,0.094,0
+kw_view,title matches regex  \bviews?\b,bool,0.0259,0
+kw_private,title matches regex  \bprivate\b,bool,0.1487,0
+kw_shared,title matches regex  \bshared\b,bool,0.0087,0
+kw_multi_bedroom,title matches regex  \b[2-9]\s*-?\s*(?:br|bd|bdr|bdrm|bedrooms?|beds?)\b,bool,0.0994,0
+is_unavailable,availability_365 == 0,bool,0.3591,0
+is_available_all_year,availability_365 == 365,bool,0.0268,0
+dist_times_square_km,"haversine distance (km) to Times Square (40.7580, -73.9855)",float64,7.0891,0
+last_review_year,calendar year of last_review (NaN if never reviewed),float64,2018.2898,8103
+reviewed_in_2019,last review in the documented dataset year 2019,bool,0.5144,0

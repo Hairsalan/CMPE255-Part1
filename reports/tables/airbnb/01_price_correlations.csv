@@ -1,0 +1,8 @@
+,pearson_r,spearman_rho
+longitude,-0.15,-0.438
+latitude,0.034,0.136
+calculated_host_listings_count,0.057,-0.106
+minimum_nights,0.043,0.101
+availability_365,0.082,0.086
+number_of_reviews,-0.048,-0.055
+reviews_per_month,-0.031,-0.019

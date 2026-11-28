@@ -1,0 +1,33 @@
+,type,passes_variance,mutual_information,mi_rank,perm_importance_mean,perm_importance_std,rf_impurity_importance,perm_rank,mi_informative,perm_informative,decision,selected
+room_type,categorical,True,0.3059,1,0.61455,0.00859,0.40419,1,True,True,kept: informative by MI and permutation,True
+dist_times_square_km,numeric,True,0.17205,4,0.08113,0.00233,0.10999,2,True,True,kept: informative by MI and permutation,True
+longitude,numeric,True,0.16712,5,0.07894,0.00349,0.09996,3,True,True,kept: informative by MI and permutation,True
+availability_365,numeric,True,0.04585,9,0.05277,0.00199,0.04629,4,True,True,kept: informative by MI and permutation,True
+log_minimum_nights,numeric,True,0.04939,8,0.03572,0.00146,0.03223,5,True,True,kept: informative by MI and permutation,True
+kw_multi_bedroom,binary,True,0.03923,10,0.01878,0.00115,0.02491,6,True,True,kept: informative by MI and permutation,True
+kw_studio,binary,True,0.0229,15,0.0113,0.00065,0.01215,7,True,True,kept: informative by MI and permutation,True
+latitude,numeric,True,0.13649,6,0.01071,0.00079,0.05593,8,True,True,kept: informative by MI and permutation,True
+log_number_of_reviews,numeric,True,0.01971,16,0.00813,0.00028,0.02355,9,True,True,kept: informative by MI and permutation,True
+log_reviews_per_month,numeric,True,0.0166,18,0.00809,0.00109,0.02711,10,True,True,kept: informative by MI and permutation,True
+neighbourhood_group,categorical,True,0.0853,7,0.00724,0.00097,0.02837,11,True,True,kept: informative by MI and permutation,True
+log_host_listings,numeric,True,0.17331,3,0.00673,0.00105,0.01917,12,True,True,kept: informative by MI and permutation,True
+neighbourhood,categorical,True,0.24407,2,0.00634,0.0005,0.02688,13,True,True,kept: informative by MI and permutation,True
+kw_loft,binary,True,0.00724,23,0.00295,0.00051,0.00465,14,False,True,kept: informative by permutation,True
+kw_luxury,binary,True,0.01482,19,0.00244,0.00034,0.00411,15,True,True,kept: informative by MI and permutation,True
+has_reviews,binary,True,0.01448,20,0.00239,0.00021,0.00388,16,True,True,kept: informative by MI and permutation,True
+kw_cozy,binary,True,0.00848,22,0.00186,0.00028,0.00293,17,False,True,kept: informative by permutation,True
+is_available_all_year,binary,True,0.00515,25,0.00143,0.00017,0.00307,18,False,True,kept: informative by permutation,True
+name_length,numeric,True,0.03328,11,0.00142,0.00078,0.02687,19,True,False,kept: informative by MI,True
+is_unavailable,binary,True,0.01767,17,0.00082,0.00043,0.00409,21,True,False,kept: informative by MI,True
+kw_private,binary,True,0.02525,13,0.00068,0.00017,0.00274,22,True,False,kept: informative by MI,True
+name_word_count,numeric,True,0.02491,14,0.00039,0.00034,0.01536,24,True,False,kept: informative by MI,True
+last_review_year,numeric,True,0.00466,26,0.00086,0.00046,0.00671,20,False,False,dropped: redundant with reviewed_in_2019 (rho=0.973); lower MI,False
+kw_view,binary,True,0.00206,28,0.00059,7e-05,0.00155,23,False,False,dropped: uninformative by both MI and permutation importance,False
+reviewed_in_2019,binary,True,0.00884,21,0.00037,0.00013,0.00294,25,False,False,dropped: uninformative by both MI and permutation importance,False
+kw_penthouse,binary,False,0.0038,27,0.00035,0.0001,0.00096,26,False,False,dropped: present in < 1% of training listings (variance rule),False
+kw_large,binary,True,0.0,31,0.00019,2e-05,0.00132,27,False,False,dropped: uninformative by both MI and permutation importance,False
+is_multi_listing_host,binary,True,0.02962,12,0.00011,0.00019,0.00461,28,True,False,dropped: redundant with log_host_listings (rho=0.974); lower MI,False
+kw_spacious,binary,True,0.00144,29,0.0001,0.00012,0.00129,29,False,False,dropped: uninformative by both MI and permutation importance,False
+kw_shared,binary,False,0.00718,24,3e-05,2e-05,0.00093,30,False,False,dropped: present in < 1% of training listings (variance rule),False
+flag_min_nights_over_365,binary,False,0.0,31,0.0,0.0,0.0,31,False,False,dropped: present in < 1% of training listings (variance rule),False
+kw_sunny,binary,True,0.00141,30,-4e-05,3e-05,0.00127,32,False,False,dropped: uninformative by both MI and permutation importance,False

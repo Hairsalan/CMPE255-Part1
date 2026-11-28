@@ -1,0 +1,3 @@
+,lower_fence_$,upper_fence_$,flagged_low,flagged_high,flagged_high_%
+IQR on raw price,-90.0,334.0,0,2972,6.08
+IQR on log(price),17.08,706.84,37,589,1.2

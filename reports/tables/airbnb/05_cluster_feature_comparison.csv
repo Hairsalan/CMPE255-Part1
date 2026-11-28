@@ -1,0 +1,5 @@
+model,RMSE_log_base,RMSE_log_base+cluster,MAE_log_base,MAE_log_base+cluster,R2_log_base,R2_log_base+cluster,MAE_usd_base,MAE_usd_base+cluster,MedAE_usd_base,MedAE_usd_base+cluster,delta_RMSE_log (right - left),delta_MAE_usd (right - left)
+Extra Trees,0.4341,0.4351,0.3047,0.305,0.6156,0.6138,56.4792,56.5273,23.2844,23.2688,0.001,0.0482
+Random Forest,0.4299,0.4304,0.3018,0.3021,0.6229,0.6221,55.964,56.045,22.916,23.1019,0.0005,0.081
+Ridge,0.4456,0.4453,0.3149,0.3143,0.5949,0.5954,57.6627,57.5667,24.42,24.3272,-0.0002,-0.096
+XGBoost,0.426,0.4266,0.2987,0.2984,0.6297,0.6288,55.5972,55.6447,22.5491,22.406,0.0006,0.0475

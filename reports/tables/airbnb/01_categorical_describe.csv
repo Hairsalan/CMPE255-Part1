@@ -1,0 +1,7 @@
+,count,unique,top,freq,top_share_%
+name,48879,47905,Hillside Hotel,18,0.04
+host_name,48874,11452,Michael,417,0.85
+neighbourhood_group,48895,5,Manhattan,21661,44.3
+neighbourhood,48895,221,Williamsburg,3920,8.02
+room_type,48895,3,Entire home/apt,25409,51.97
+last_review,38843,1764,2019-06-23,1413,3.64

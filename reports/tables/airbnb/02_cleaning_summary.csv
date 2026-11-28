@@ -1,0 +1,18 @@
+issue_identified,records_affected,treatment_applied,reason,remaining_issue
+reviews_per_month missing,10052,Filled with 0,Missing exactly when number_of_reviews == 0 (verified); 0 is the true value,None
+last_review missing,10052,Not imputed (NaT); has_reviews indicator added,Never-reviewed listings have no review date; inventing one would be fabrication,Intentional NaT; NB03 derives days_since_last_review
+last_review stored as text,38843,Parsed to datetime64 (strict format),Enables date arithmetic,None
+name missing,16,Filled with empty string,Free text; no title is not a reason to drop a listing,None
+host_name missing,21,Column dropped from cleaned file,Personal data with no modeling role; host_id identifies hosts,None
+Exact duplicate rows / duplicate id,0,None needed,Verified none exist,None
+"Near-duplicate listings (same host, title, price)",125,Kept,Distinct units (different coordinates),Host-grouped split in NB03
+Coordinates outside NYC / inconsistent with neighbourhood,0,None needed,All inside NYC; max 4.02 km from neighbourhood median,None
+price == 0,11,Rows removed (saved to 02_removed_rows.csv),Invalid target; true price unknown,None
+"price >= $1,000 (extreme tail)",298,Kept; flag_extreme_price added,"Never-reviewed share jumps to >50% at $1,000, but genuine luxury cannot be ruled out",Compare models with/without (training rows only) in NB05
+price above log-IQR fence,589,Kept; flag_price_iqr_high added,"Statistical outlier on log scale, mostly a continuous tail",Diagnostic only
+Isolation Forest multivariate anomalies (1%),489,Kept; flag_iforest_outlier added,"Flags commercial hosts / sparse areas, not price errors",Diagnostic only
+price highly skewed,48884,None in cleaning,"A transformation, not an error",NB03/NB05: model log1p(price)
+minimum_nights > 365,14,Original kept; minimum_nights_capped (365) + flag added,"Values up to 1,250 nights are implausible for short-term rentals",Choose original vs. capped per model in NB03
+reviews_per_month extreme values,39,Kept unchanged,Arithmetically consistent (short review histories),NB03: log transform for linear models
+availability_365 == 0,17530,Kept unchanged,"Valid value (no open days), not missing",NB03: optional is_unavailable indicator
+High-cardinality neighbourhood,221,None in cleaning,Encoding must be learned on training data only,NB03: grouped / target encoding after split

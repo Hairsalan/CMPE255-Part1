@@ -1,0 +1,35 @@
+id,host_id,name,neighbourhood_group,neighbourhood,room_type,price,minimum_nights,number_of_reviews,availability_365,exclusion_reason,price_robust_z_within_room_type
+7003697,20582832,Furnished room in Astoria apartment,Queens,Astoria,Private room,10000,100,2,0,"E1: placeholder price ($9,999/$10,000)",10.35
+13894339,5143901,Luxury 1 bedroom apt. -stunning Manhattan views,Brooklyn,Greenpoint,Entire home/apt,10000,5,5,0,"E1: placeholder price ($9,999/$10,000)",8.5
+22436899,72390391,1-BR Lincoln Center,Manhattan,Upper West Side,Entire home/apt,10000,30,0,83,"E1: placeholder price ($9,999/$10,000)",8.5
+4737930,1235070,Spanish Harlem Apt,Manhattan,East Harlem,Entire home/apt,9999,5,1,0,"E1: placeholder price ($9,999/$10,000)",8.5
+31340283,4382127,2br - The Heart of NYC: Manhattans Lower East Side,Manhattan,Lower East Side,Entire home/apt,9999,30,0,365,"E1: placeholder price ($9,999/$10,000)",8.5
+29547314,35303743,"Apartment New York 
+Hell’s Kitchens",Manhattan,Upper West Side,Private room,6500,30,0,97,"E2: private/shared room priced >= $1,000 with zero reviews",9.45
+33796251,8748976,Beautiful private Brooklyn room with kitchenette,Brooklyn,Bedford-Stuyvesant,Private room,4200,114,0,347,"E2: private/shared room priced >= $1,000 with zero reviews",8.54
+22296097,3750764,Chelsea Gallery Space for events and exhibitions,Manhattan,Chelsea,Private room,3210,1,0,364,"E2: private/shared room priced >= $1,000 with zero reviews",7.98
+31470004,71241932,Private bedroom/Bathroom in a 2 bedroom apartment,Manhattan,East Village,Private room,2500,60,0,90,"E2: private/shared room priced >= $1,000 with zero reviews",7.45
+19698169,131826530,"""The luxury of Comfort""",Bronx,Riverdale,Private room,2500,2,0,179,"E2: private/shared room priced >= $1,000 with zero reviews",7.45
+22295960,3750764,Chelsea Gallery Space for events and exhibitions,Manhattan,Chelsea,Private room,2010,1,0,364,"E2: private/shared room priced >= $1,000 with zero reviews",7.0
+5582283,26098783,Cozy bedroom in Brooklyn Sunsetpark,Brooklyn,Sunset Park,Private room,2000,2,0,365,"E2: private/shared room priced >= $1,000 with zero reviews",6.99
+18610554,7055854,"Private bedroom, Queenbed on suite bath and closet",Manhattan,East Harlem,Private room,2000,6,0,219,"E2: private/shared room priced >= $1,000 with zero reviews",6.99
+34737386,15690228,Great Duplex in Gramercy (private bedroom + bath),Manhattan,Gramercy,Private room,1900,7,0,332,"E2: private/shared room priced >= $1,000 with zero reviews",6.88
+30145754,113675409,Large shared apartment in Alphabet City,Manhattan,East Village,Private room,1880,180,0,358,"E2: private/shared room priced >= $1,000 with zero reviews",6.86
+35109246,88988332,Bedroom in heart of Cobble Hill BK w/ private roof,Brooklyn,Cobble Hill,Private room,1750,30,0,179,"E2: private/shared room priced >= $1,000 with zero reviews",6.71
+1861281,9709464,Carol,Manhattan,East Village,Private room,1700,1,0,0,"E2: private/shared room priced >= $1,000 with zero reviews",6.65
+7380251,38661692,Private Room in New Bed-Stuy Lofts,Brooklyn,Bedford-Stuyvesant,Private room,1600,1,0,0,"E2: private/shared room priced >= $1,000 with zero reviews",6.52
+30348506,198861577,1500 SQ FT Williamsburg  Penthouse,Brooklyn,Williamsburg,Private room,1600,1,0,0,"E2: private/shared room priced >= $1,000 with zero reviews",6.52
+24137869,1261480,Master Garden Suite @ Northern Lights Mansion,Manhattan,Harlem,Private room,1500,2,0,192,"E2: private/shared room priced >= $1,000 with zero reviews",6.39
+5257388,27212322,Private room in 3rd bedroom apt.,Manhattan,Hell's Kitchen,Private room,1450,1,0,0,"E2: private/shared room priced >= $1,000 with zero reviews",6.31
+30538753,854567,Beauitful spacious Loft apartment,Brooklyn,Bedford-Stuyvesant,Private room,1350,21,0,365,"E2: private/shared room priced >= $1,000 with zero reviews",6.17
+25511717,75110137,"Gorgeous summer spot in boerum hill, brooklyn!",Brooklyn,Gowanus,Private room,1333,50,0,365,"E2: private/shared room priced >= $1,000 with zero reviews",6.14
+12543988,17763535,Sunny Williamsburg Sublet,Brooklyn,Williamsburg,Private room,1300,1,0,0,"E2: private/shared room priced >= $1,000 with zero reviews",6.09
+468613,2325861,$ (Phone number hidden by Airbnb) weeks - room f,Manhattan,Lower East Side,Private room,1300,1,0,0,"E2: private/shared room priced >= $1,000 with zero reviews",6.09
+32438036,243655782,Sunny 3 Story 5BR 5Bath Townhouse Upper East Side!,Manhattan,Upper East Side,Private room,1250,5,0,116,"E2: private/shared room priced >= $1,000 with zero reviews",6.0
+2260274,11542120,SUPER LOCATION 4 SUPER BOWL WKEND!!,Manhattan,Greenwich Village,Private room,1250,1,0,0,"E2: private/shared room priced >= $1,000 with zero reviews",6.0
+26139678,18497228,Private cozy room in perfect UWS,Manhattan,Morningside Heights,Private room,1200,60,0,365,"E2: private/shared room priced >= $1,000 with zero reviews",5.92
+13025960,71948176,Bright & Cozy Furnitured 4 Sublet,Brooklyn,Bedford-Stuyvesant,Private room,1000,1,0,0,"E2: private/shared room priced >= $1,000 with zero reviews",5.54
+20420507,65830935,Beautiful Big Brownstone Bedroom w/ Natural Light,Brooklyn,Bedford-Stuyvesant,Private room,1000,2,0,0,"E2: private/shared room priced >= $1,000 with zero reviews",5.54
+30935679,231163395,Ashly’s apartment,Manhattan,Harlem,Private room,1000,30,0,90,"E2: private/shared room priced >= $1,000 with zero reviews",5.54
+19057018,356490,1BR/1BA in 2BR/2BA Flushing,Queens,Flushing,Shared room,1000,1,0,0,"E2: private/shared room priced >= $1,000 with zero reviews",5.26
+2230982,11385753,An Accomodating Apartment on Wall,Manhattan,Financial District,Shared room,1000,1,0,0,"E2: private/shared room priced >= $1,000 with zero reviews",5.26

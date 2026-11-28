@@ -1,0 +1,10 @@
+model,rank,family,MAE_log,RMSE_log,R2_log,MAE_usd,MedAE_usd,RMSE_usd,R2_usd,cv_rmse_log (train-internal)
+XGBoost,1,traditional,0.2987,0.426,0.6297,55.5972,22.5491,201.8494,0.1725,0.4242
+Random Forest,2,traditional,0.3018,0.4299,0.6229,55.964,22.916,202.9879,0.1631,0.43
+AutoViML AV_catboost,3,AutoViML,0.3044,0.4331,0.6174,56.4602,23.1057,201.74,0.1733,
+AutoViML AV_catboost ensemble,4,AutoViML,0.3035,0.4332,0.6171,56.1688,22.9904,203.8442,0.156,
+Extra Trees,5,traditional,0.3047,0.4341,0.6156,56.4792,23.2844,203.1396,0.1618,0.4339
+Ridge,6,traditional,0.3149,0.4456,0.5949,57.6627,24.42,204.4913,0.1506,0.4423
+Group-median baseline,7,baseline,0.3727,0.5198,0.4488,66.0632,30.0,214.4632,0.0658,0.5116
+Mean baseline,8,baseline,0.5552,0.7003,-0.0006,86.0494,50.7988,225.8897,-0.0364,0.6896
+Median baseline,9,baseline,0.5549,0.7057,-0.016,86.0061,45.0,227.4805,-0.0511,0.6929

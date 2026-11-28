@@ -1,0 +1,5 @@
+,count
+exact duplicate rows,0
+duplicate id,0
+duplicate rows ignoring id,0
+"near-duplicates (host+name+neighbourhood+room_type+price), extra copies",125

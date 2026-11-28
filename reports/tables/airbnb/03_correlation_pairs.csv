@@ -1,0 +1,10 @@
+feature_a,feature_b,spearman_rho,redundant_(|rho|>0.9)
+log_host_listings,is_multi_listing_host,0.974,True
+last_review_year,reviewed_in_2019,0.973,True
+log_number_of_reviews,log_reviews_per_month,0.852,False
+availability_365,is_unavailable,-0.851,False
+name_length,name_word_count,0.82,False
+log_reviews_per_month,reviewed_in_2019,0.794,False
+log_reviews_per_month,last_review_year,0.724,False
+log_number_of_reviews,has_reviews,0.706,False
+log_reviews_per_month,has_reviews,0.705,False

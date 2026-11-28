@@ -1,0 +1,13 @@
+,raw file,cleaned,change
+rows,145366,145392,
+unique timestamps,145362,145392,
+duplicate timestamps,4,0,
+missing grid hours,30,0,
+chronologically sorted,False,True,
+mean,32080.222830648156,32078.862513068118,-1.36
+std,6464.012166412735,6464.2928612953265,+0.28
+min,14544.0,14544.0,+0.00
+25%,27573.0,27571.0,-2.00
+median,31421.0,31420.0,-1.00
+75%,35650.0,35647.0,-3.00
+max,62009.0,62009.0,+0.00

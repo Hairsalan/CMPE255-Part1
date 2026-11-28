@@ -1,0 +1,51 @@
+{
+  "chosen_model": "Random Forest",
+  "chosen_on": "validation RMSE (imputed hours excluded)",
+  "features": [
+    "lag_24",
+    "lag_168",
+    "hour",
+    "day_of_week",
+    "roll_mean_24",
+    "hour_cos",
+    "dow_cos",
+    "dow_sin",
+    "doy_cos",
+    "lag_336",
+    "lag_48",
+    "roll_std_24",
+    "doy_sin",
+    "hour_sin"
+  ],
+  "training_rows": 127536,
+  "training_period": [
+    "2002-01-15 01:00:00",
+    "2016-08-03 00:00:00"
+  ],
+  "forecast_horizon_hours": 24,
+  "validation_metrics": {
+    "MAE_MW": 1767.929,
+    "RMSE_MW": 2404.6608,
+    "R2": 0.8672,
+    "MAPE_%": 5.5605
+  },
+  "test_metrics": {
+    "MAE_MW": 1888.7731,
+    "RMSE_MW": 2579.5265,
+    "R2": 0.8186,
+    "MAPE_%": 5.9295
+  },
+  "autoviml_config": {
+    "hyper_param": "RS",
+    "feature_reduction": true,
+    "scoring_parameter": "rmse",
+    "Boosting_Flag": "CatBoost",
+    "KMeans_Featurizer": false,
+    "Add_Poly": 0,
+    "Stacking_Flag": false,
+    "Binning_Flag": false,
+    "Imbalanced_Flag": false,
+    "GPU_flag": false,
+    "verbose": 0
+  }
+}

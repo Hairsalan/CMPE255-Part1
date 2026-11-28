@@ -1,0 +1,222 @@
+neighbourhood,borough,listings,median_price
+Williamsburg,Brooklyn,3920,105.0
+Bedford-Stuyvesant,Brooklyn,3714,80.0
+Harlem,Manhattan,2658,89.0
+Bushwick,Brooklyn,2465,65.0
+Upper West Side,Manhattan,1971,150.0
+Hell's Kitchen,Manhattan,1958,168.0
+East Village,Manhattan,1853,150.0
+Upper East Side,Manhattan,1798,149.0
+Crown Heights,Brooklyn,1564,85.0
+Midtown,Manhattan,1545,210.0
+East Harlem,Manhattan,1117,99.0
+Greenpoint,Brooklyn,1115,119.0
+Chelsea,Manhattan,1113,199.0
+Lower East Side,Manhattan,911,139.0
+Astoria,Queens,900,85.0
+Washington Heights,Manhattan,899,72.0
+West Village,Manhattan,768,200.0
+Financial District,Manhattan,744,200.0
+Flatbush,Brooklyn,621,72.0
+Clinton Hill,Brooklyn,572,120.0
+Long Island City,Queens,537,99.0
+Prospect-Lefferts Gardens,Brooklyn,535,80.0
+Park Slope,Brooklyn,506,145.0
+East Flatbush,Brooklyn,500,75.0
+Fort Greene,Brooklyn,489,130.0
+Murray Hill,Manhattan,485,190.0
+Kips Bay,Manhattan,470,152.0
+Flushing,Queens,426,65.0
+Ridgewood,Queens,423,60.0
+Greenwich Village,Manhattan,392,197.5
+Sunset Park,Brooklyn,390,80.0
+Chinatown,Manhattan,368,129.0
+Sunnyside,Queens,363,75.0
+SoHo,Manhattan,358,199.0
+Prospect Heights,Brooklyn,357,124.0
+Morningside Heights,Manhattan,346,98.5
+Gramercy,Manhattan,338,165.0
+Ditmars Steinway,Queens,309,79.0
+Theater District,Manhattan,288,190.0
+South Slope,Brooklyn,284,135.0
+Nolita,Manhattan,253,179.0
+Inwood,Manhattan,252,77.5
+Gowanus,Brooklyn,247,129.0
+Elmhurst,Queens,237,59.0
+Woodside,Queens,235,60.0
+Carroll Gardens,Brooklyn,233,150.0
+Jamaica,Queens,231,70.0
+East New York,Brooklyn,218,75.0
+Jackson Heights,Queens,186,68.5
+East Elmhurst,Queens,185,60.0
+Boerum Hill,Brooklyn,177,150.0
+Tribeca,Manhattan,177,295.0
+Kensington,Brooklyn,175,70.0
+Sheepshead Bay,Brooklyn,164,65.0
+Windsor Terrace,Brooklyn,157,123.0
+Brooklyn Heights,Brooklyn,154,150.0
+Canarsie,Brooklyn,147,85.0
+Forest Hills,Queens,144,80.0
+Bay Ridge,Brooklyn,141,85.0
+Borough Park,Brooklyn,136,53.5
+Cypress Hills,Brooklyn,135,68.0
+Little Italy,Manhattan,121,150.0
+Maspeth,Queens,110,65.0
+Midwood,Brooklyn,109,75.0
+Rego Park,Queens,106,67.0
+Cobble Hill,Brooklyn,99,156.0
+Richmond Hill,Queens,94,65.0
+Woodhaven,Queens,88,52.0
+Springfield Gardens,Queens,85,80.0
+Downtown Brooklyn,Brooklyn,83,135.0
+Flatlands,Brooklyn,83,85.0
+Flatiron District,Manhattan,80,225.0
+Red Hook,Brooklyn,79,117.0
+NoHo,Manhattan,78,250.0
+Arverne,Queens,77,125.0
+Roosevelt Island,Manhattan,77,80.0
+St. Albans,Queens,76,61.5
+Brighton Beach,Brooklyn,75,85.0
+Bensonhurst,Brooklyn,75,75.0
+Two Bridges,Manhattan,72,109.5
+Kingsbridge,Bronx,70,70.0
+Battery Park City,Manhattan,70,195.0
+Gravesend,Brooklyn,68,70.0
+Corona,Queens,64,40.0
+Fordham,Bronx,63,60.0
+Ozone Park,Queens,62,75.0
+Longwood,Bronx,62,75.0
+Brownsville,Brooklyn,61,62.0
+Mott Haven,Bronx,60,74.0
+Queens Village,Queens,60,75.0
+Rosedale,Queens,59,65.0
+Briarwood,Queens,56,71.5
+Rockaway Beach,Queens,56,125.0
+Fort Hamilton,Brooklyn,55,90.0
+Glendale,Queens,54,84.0
+Civic Center,Manhattan,52,169.0
+Wakefield,Bronx,50,60.0
+Concourse,Bronx,50,81.0
+St. George,Staten Island,48,96.0
+Port Morris,Bronx,46,62.5
+Tompkinsville,Staten Island,42,62.5
+Allerton,Bronx,42,66.5
+Columbia St,Brooklyn,42,132.5
+South Ozone Park,Queens,40,69.0
+Williamsbridge,Bronx,40,64.0
+Parkchester,Bronx,39,55.0
+Bayside,Queens,39,65.0
+Stuyvesant Town,Manhattan,37,115.0
+DUMBO,Brooklyn,36,189.0
+Vinegar Hill,Brooklyn,34,175.0
+Concourse Village,Bronx,32,65.0
+Fresh Meadows,Queens,32,72.0
+Kew Gardens,Queens,32,67.5
+Middle Village,Queens,31,99.0
+Norwood,Bronx,31,58.0
+Far Rockaway,Queens,29,63.0
+Pelham Gardens,Bronx,28,75.0
+Claremont Village,Bronx,28,68.5
+Highbridge,Bronx,27,70.0
+Stapleton,Staten Island,27,75.0
+Concord,Staten Island,26,34.5
+Kew Gardens Hills,Queens,26,92.5
+Cambria Heights,Queens,26,60.0
+Throgs Neck,Bronx,24,74.5
+Belmont,Bronx,24,52.5
+Clason Point,Bronx,21,80.0
+University Heights,Bronx,21,55.0
+Arrochar,Staten Island,21,65.0
+Mount Hope,Bronx,20,60.0
+Howard Beach,Queens,20,100.0
+College Point,Queens,19,60.0
+Bronxdale,Bronx,19,50.0
+Randall Manor,Staten Island,19,79.0
+Jamaica Estates,Queens,19,135.0
+Morrisania,Bronx,18,73.5
+City Island,Bronx,18,97.5
+West Brighton,Staten Island,18,69.5
+Laurelton,Queens,18,75.0
+Hunts Point,Bronx,18,40.0
+Bayswater,Queens,17,70.0
+Morris Heights,Bronx,17,51.0
+Coney Island,Brooklyn,17,100.0
+Bath Beach,Brooklyn,17,69.0
+Pelham Bay,Bronx,17,89.0
+Soundview,Bronx,15,49.0
+Morris Park,Bronx,15,60.0
+Clifton,Staten Island,15,75.0
+Bellerose,Queens,14,85.0
+Hollis,Queens,14,77.5
+Navy Yard,Brooklyn,14,150.0
+Schuylerville,Bronx,13,65.0
+Eastchester,Bronx,13,75.0
+Edenwald,Bronx,13,75.0
+Fieldston,Bronx,12,67.0
+Dyker Heights,Brooklyn,12,82.5
+Marble Hill,Manhattan,12,76.5
+Van Nest,Bronx,11,50.0
+Whitestone,Queens,11,49.0
+Tremont,Bronx,11,41.0
+Riverdale,Bronx,11,150.0
+Edgemere,Queens,11,65.0
+Woodlawn,Bronx,11,68.0
+Melrose,Bronx,10,74.5
+North Riverdale,Bronx,10,65.0
+Great Kills,Staten Island,10,83.0
+Westchester Square,Bronx,10,67.5
+East Morrisania,Bronx,10,72.5
+Bergen Beach,Brooklyn,10,96.0
+Castle Hill,Bronx,9,39.0
+Port Richmond,Staten Island,9,50.0
+Jamaica Hills,Queens,8,83.5
+Belle Harbor,Queens,8,155.0
+Manhattan Beach,Brooklyn,8,112.0
+South Beach,Staten Island,8,67.5
+New Springville,Staten Island,8,63.0
+Douglaston,Queens,8,65.0
+Mariners Harbor,Staten Island,8,71.5
+Unionport,Bronx,7,90.0
+Tottenville,Staten Island,7,100.0
+Dongan Hills,Staten Island,7,70.0
+Baychester,Bronx,7,75.0
+Sea Gate,Brooklyn,7,125.0
+Rosebank,Staten Island,7,100.0
+Grymes Hill,Staten Island,7,125.0
+Shore Acres,Staten Island,7,100.0
+Midland Beach,Staten Island,6,95.0
+Mount Eden,Bronx,6,45.5
+Grant City,Staten Island,6,66.0
+Bull's Head,Staten Island,6,45.0
+Bay Terrace,Queens,6,141.5
+Little Neck,Queens,5,50.0
+New Brighton,Staten Island,5,55.0
+New Dorp Beach,Staten Island,5,40.0
+Emerson Hill,Staten Island,5,78.0
+Oakwood,Staten Island,5,65.0
+Mill Basin,Brooklyn,4,167.5
+Olinville,Bronx,4,53.0
+Arden Heights,Staten Island,4,72.5
+Castleton Corners,Staten Island,4,107.5
+Prince's Bay,Staten Island,4,151.5
+Spuyten Duyvil,Bronx,4,99.5
+Holliswood,Queens,4,112.5
+Todt Hill,Staten Island,4,98.5
+Neponsit,Queens,3,274.0
+Eltingville,Staten Island,3,70.0
+Graniteville,Staten Island,3,71.0
+Huguenot,Staten Island,3,100.0
+Breezy Point,Queens,3,195.0
+Westerleigh,Staten Island,2,71.5
+Howland Hook,Staten Island,2,100.0
+Co-op City,Bronx,2,77.5
+"Bay Terrace, Staten Island",Staten Island,2,102.5
+West Farms,Bronx,2,122.0
+Lighthouse Hill,Staten Island,2,157.5
+Silver Lake,Staten Island,2,70.0
+Rossville,Staten Island,1,75.0
+Richmondtown,Staten Island,1,78.0
+Willowbrook,Staten Island,1,249.0
+Fort Wadsworth,Staten Island,1,800.0
+New Dorp,Staten Island,1,57.0
+Woodrow,Staten Island,1,700.0

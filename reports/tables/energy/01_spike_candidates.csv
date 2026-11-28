@@ -1,0 +1,6 @@
+Datetime,spike_z,flag_spike_confirmed,prev hour,value,next hour,period,decision
+2002-03-28 17:00:00,-8.172,False,29252.0,29085.0,34714.0,train,keep: flagged for review
+2002-03-28 18:00:00,13.201,True,29085.0,34714.0,31056.0,train,replace with neighbour average (training only)
+2002-11-19 05:00:00,13.722,True,26006.0,32332.0,29003.0,train,replace with neighbour average (training only)
+2002-11-19 06:00:00,-10.136,False,32332.0,29003.0,32856.0,train,keep: flagged for review
+2003-07-20 11:00:00,8.783,False,30002.0,35117.0,34063.0,train,keep: flagged for review

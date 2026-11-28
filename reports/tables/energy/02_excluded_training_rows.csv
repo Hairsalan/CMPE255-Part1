@@ -1,0 +1,3 @@
+Datetime,PJME_MW_before_anomaly_treatment,PJME_MW,spike_z,reason
+2002-03-28 18:00:00,34714.0,30070.5,13.201,"confirmed recording error: isolated one-hour spike (notebook 01, robust z ≥ 10)"
+2002-11-19 05:00:00,32332.0,27504.5,13.722,"confirmed recording error: isolated one-hour spike (notebook 01, robust z ≥ 10)"

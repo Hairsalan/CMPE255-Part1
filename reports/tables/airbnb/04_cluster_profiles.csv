@@ -1,0 +1,4 @@
+cluster,name,listings,median_dist_times_square_km,median_availability_365,unavailable_all_year_pct,median_minimum_nights,min_nights_30plus_pct,median_number_of_reviews,never_reviewed_pct,median_reviews_per_month,last_reviewed_2019_pct,median_host_listings,multi_listing_host_pct,median_price_descriptive
+1,Active short-stay,14350,7.892,158.0,8.369,2.0,1.394,36.0,0.0,2.16,92.606,1.0,42.794,100.0
+2,Dormant / occasional,21205,6.118,0.0,60.085,3.0,3.702,2.0,31.045,0.1,26.451,1.0,18.925,109.0
+0,Long-stay commercial,3585,4.306,322.0,3.124,30.0,75.035,1.0,42.399,0.07,34.477,20.0,87.838,142.0

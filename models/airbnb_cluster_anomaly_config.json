@@ -1,0 +1,126 @@
+{
+  "cluster_features_numeric": [
+    "latitude",
+    "longitude",
+    "availability_365",
+    "log_minimum_nights",
+    "log_number_of_reviews",
+    "log_reviews_per_month",
+    "log_host_listings"
+  ],
+  "cluster_features_categorical": [
+    "room_type"
+  ],
+  "k": 3,
+  "cluster_names": {
+    "0": "Long-stay commercial",
+    "1": "Active short-stay",
+    "2": "Dormant / occasional"
+  },
+  "anomaly_features": [
+    "dist_times_square_km",
+    "availability_365",
+    "log_minimum_nights",
+    "log_number_of_reviews",
+    "log_reviews_per_month",
+    "log_host_listings"
+  ],
+  "iqr_fences": {
+    "lower_1.5": {
+      "dist_times_square_km": -4.531051123950824,
+      "availability_365": -340.5,
+      "log_minimum_nights": -0.954771252442219,
+      "log_number_of_reviews": -3.0342127941220554,
+      "log_reviews_per_month": -1.323632315517086,
+      "log_host_listings": 0.0849495183976986
+    },
+    "upper_1.5": {
+      "dist_times_square_km": 17.736297696735484,
+      "availability_365": 567.5,
+      "log_minimum_nights": 3.439677902230219,
+      "log_number_of_reviews": 6.905413805029946,
+      "log_reviews_per_month": 2.3106424276038933,
+      "log_host_listings": 1.7068099508303565
+    },
+    "lower_3.0": {
+      "dist_times_square_km": -12.88130693170819,
+      "availability_365": -681.0,
+      "log_minimum_nights": -2.6026896854443833,
+      "log_number_of_reviews": -6.761572768804056,
+      "log_reviews_per_month": -2.6864853441874534,
+      "log_host_listings": -0.5232481437645481
+    },
+    "upper_3.0": {
+      "dist_times_square_km": 26.086553504492848,
+      "availability_365": 908.0,
+      "log_minimum_nights": 5.087596335232384,
+      "log_number_of_reviews": 10.632773779711947,
+      "log_reviews_per_month": 3.6734954562742606,
+      "log_host_listings": 2.315007612992603
+    }
+  },
+  "robust_z": {
+    "median": {
+      "dist_times_square_km": 6.369830701330099,
+      "availability_365": 45.0,
+      "log_minimum_nights": 1.3862943611198906,
+      "log_number_of_reviews": 1.791759469228055,
+      "log_reviews_per_month": 0.31481073984003355,
+      "log_host_listings": 0.6931471805599453
+    },
+    "scale": {
+      "dist_times_square_km": 4.120142225207204,
+      "availability_365": 66.717,
+      "log_minimum_nights": 0.6011425692811645,
+      "log_number_of_reviews": 1.70896264143465,
+      "log_reviews_per_month": 0.4667384028868337,
+      "log_host_listings": 0.5022452505863327
+    },
+    "threshold": 3.5
+  },
+  "iforest": {
+    "n_estimators": 300,
+    "contamination": 0.01,
+    "random_state": 42
+  },
+  "exclusion_rules": {
+    "E1": "price in {9999, 10000}",
+    "E2": "room_type != 'Entire home/apt' and price >= 1000 and number_of_reviews == 0"
+  },
+  "excluded_training_ids": [
+    468613,
+    1861281,
+    2230982,
+    2260274,
+    4737930,
+    5257388,
+    5582283,
+    7003697,
+    7380251,
+    12543988,
+    13025960,
+    13894339,
+    18610554,
+    19057018,
+    19698169,
+    20420507,
+    22295960,
+    22296097,
+    22436899,
+    24137869,
+    25511717,
+    26139678,
+    29547314,
+    30145754,
+    30348506,
+    30538753,
+    30935679,
+    31340283,
+    31470004,
+    32438036,
+    33796251,
+    34737386,
+    35109246
+  ],
+  "fitted_on": "training rows only (airbnb_train.parquet)"
+}

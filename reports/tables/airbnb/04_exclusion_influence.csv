@@ -1,0 +1,3 @@
+,rows,share_of_rows_%,share_of_total_squared_deviation_%,mean_squared_deviation
+excluded (E1/E2),33,0.084,3.304,11.56
+retained,39107,99.916,96.696,0.286

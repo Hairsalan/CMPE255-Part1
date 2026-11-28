@@ -1,0 +1,20 @@
+,violations_raw,violations_clean,status
+price <= 0,11.0,0,OK
+minimum_nights < 1,0.0,0,OK
+number_of_reviews < 0,0.0,0,OK
+reviews_per_month < 0,0.0,0,OK
+reviews_per_month missing,10052.0,0,OK
+rpm > 0 does not match reviews > 0,0.0,0,OK
+last_review present does not match reviews > 0,0.0,0,OK
+last_review after snapshot date,0.0,0,OK
+last_review before Airbnb existed,0.0,0,OK
+"availability_365 outside [0, 365]",0.0,0,OK
+calculated_host_listings_count < 1,0.0,0,OK
+coordinates outside NYC,0.0,0,OK
+unknown room_type,0.0,0,OK
+unknown neighbourhood_group,0.0,0,OK
+duplicate id,0.0,0,OK
+minimum_nights_capped > 365,,0,OK
+"minimum_nights > 365 (original, preserved)",14.0,14,kept on purpose
+flag_min_nights_over_365 inconsistent,,0,OK
+has_reviews inconsistent,,0,OK

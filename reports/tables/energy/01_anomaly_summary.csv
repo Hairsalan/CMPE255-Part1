@@ -1,0 +1,6 @@
+,hours flagged,of which in training,action
+A: spike candidate (|z|≥8),5,5.0,keep (review)
+"A: confirmed spike (|z|≥10, local max)",2,2.0,replace with neighbour average (training only)
+B: extreme high (>Q3+3·IQR),390,360.0,keep
+B: extreme low (<Q1−3·IQR),56,50.0,keep
+A ∩ B overlap (any A candidate also flagged by B),0,,—

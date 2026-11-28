@@ -1,0 +1,10 @@
+check,passed
+lag_24 equals load at t − 24 h (timestamp lookup),True
+lag_48 equals load at t − 48 h (timestamp lookup),True
+lag_168 equals load at t − 168 h (timestamp lookup),True
+lag_336 equals load at t − 336 h (timestamp lookup),True
+features at 2002-07-28 09:00:00 unchanged when hours t−23…t and all later hours are corrupted,True
+features at 2016-08-03 01:00:00 unchanged when hours t−23…t and all later hours are corrupted,True
+features at 2017-08-03 01:00:00 unchanged when hours t−23…t and all later hours are corrupted,True
+features at 2018-08-03 00:00:00 unchanged when hours t−23…t and all later hours are corrupted,True
+every history feature uses data ≥ 24 h old,True

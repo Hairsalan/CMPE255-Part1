@@ -1,0 +1,9 @@
+,result
+missing PJME_MW in raw file,0.0
+non-numeric PJME_MW in raw file,0.0
+zero or negative load,0.0
+non-integer MW readings,0.0
+hours equal to the previous hour's value,54.0
+longest run of identical consecutive values (hours),2.0
+minimum load (MW),14544.0
+maximum load (MW),62009.0

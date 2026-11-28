@@ -1,0 +1,5 @@
+model,candidates,best_val_rmse_log,worst_val_rmse_log,best_params,seconds
+Ridge,7,0.427,0.4316,{'alpha': 10},1.5
+Random Forest,4,0.4121,0.415,"{'min_samples_leaf': 5, 'max_features': 0.33}",27.7
+Extra Trees,4,0.418,0.424,"{'min_samples_leaf': 5, 'max_features': 0.5}",37.8
+XGBoost,4,0.4092,0.4118,"{'learning_rate': 0.03, 'max_depth': 6, 'n_estimators': 1200, 'min_child_weight': 10, 'colsample_bytree': 0.5, 'reg_lambda': 5.0}",14.9

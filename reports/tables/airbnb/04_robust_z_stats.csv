@@ -1,0 +1,7 @@
+,median,MAD,scale_used,scale_rule,train_flagged
+dist_times_square_km,6.3698,2.779,4.1201,1.4826*MAD,444
+availability_365,45.0,45.0,66.717,1.4826*MAD,7600
+log_minimum_nights,1.3863,0.4055,0.6011,1.4826*MAD,441
+log_number_of_reviews,1.7918,1.1527,1.709,1.4826*MAD,0
+log_reviews_per_month,0.3148,0.3148,0.4667,1.4826*MAD,606
+log_host_listings,0.6931,0.0,0.5022,1.2533*meanAD (MAD=0),2388

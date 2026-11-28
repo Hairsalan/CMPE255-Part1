@@ -1,0 +1,5 @@
+,train_flagged,train_%,test_flagged (report only),test_% (report only)
+IQR (1.5·IQR),6038,15.43,1507,15.47
+"IQR (3·IQR, sensitivity)",2694,6.88,655,6.72
+Robust Z (|z| > 3.5),9451,24.15,2335,23.96
+Isolation Forest (1%),392,1.0,39,0.4
